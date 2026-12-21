@@ -4,7 +4,7 @@ import argparse
 import gzip
 import json
 import tempfile
-from datetime import date
+from datetime import date, timedelta
 from decimal import Decimal
 from pathlib import Path
 
@@ -19,12 +19,32 @@ def _events(root,spec):
     return AppendOnlyLedger.load(root/"accounts"/(account_id(spec)+".jsonl")).events
 
 
+# Independently checked GitHub source revisions:
+# 35f35bdf5c15cae662d307cf21ffd64578164757 (2026-10-05) omitted signal_scores.
+# c469a9db35de0476552a49bd85b83ebf7f1fd1c6 (2026-10-06) added signal_scores.
+# Compatibility projection is limited to a transient candidate ledger, never historical writes.
+LEGACY_TARGET_DATE = date(2026, 10, 5)
+
+
+def project_legacy_schema(events):
+    ledger=AppendOnlyLedger()
+    for e in events:
+        payload=dict(e.payload)
+        if e.event_type=="TARGETS" and e.event_date==LEGACY_TARGET_DATE:
+            require(set(payload)=={"signal_date","targets","signal_scores","spec_fingerprint"},
+                    "unexpected candidate legacy projection payload")
+            payload.pop("signal_scores")
+        ledger.append(e.event_id,e.event_type,e.event_date,payload)
+    return ledger.events
+
+
 def compare_prefix(original, candidate):
     dates=sorted(p.stem for p in (original/"runs").glob("*.json"))
     require(dates==sorted(p.stem for p in (candidate/"runs").glob("*.json")),"prefix dates mismatch")
     counts={"account_days":0,"exact_equity":0,"exact_cash":0,"exact_positions":0,"exact_fees":0,"exact_fill_lists":0,
             "exact_eligible_counts":0,"exact_target_events":0,"target_events_compared":0,"exact_ledger_chains":0,
-            "exact_target_weights":0,"exact_numeric_target_weights":0,"exact_non_target_events":0,"non_target_events_compared":0}
+            "exact_target_weights":0,"exact_numeric_target_weights":0,"exact_non_target_events":0,"non_target_events_compared":0,
+            "legacy_schema_only_target_events":0,"exact_ledger_chains_after_legacy_projection":0}
     mismatches=[]
     eligible_mismatches=[]
     target_payload_mismatches=[]
@@ -46,6 +66,10 @@ def compare_prefix(original, candidate):
     for spec in SHADOW_STRATEGY_REGISTRY:
         a,b=_events(original,spec),_events(candidate,spec)
         if a==b:counts["exact_ledger_chains"]+=1
+        legacy=[e for e in a if e.event_type=="TARGETS" and e.event_date==LEGACY_TARGET_DATE and set(dict(e.payload))=={"signal_date","targets","spec_fingerprint"}]
+        if legacy:
+            projected=project_legacy_schema(b)
+            if a==projected:counts["exact_ledger_chains_after_legacy_projection"]+=1
         old_non={e.event_id:e for e in a if e.event_type!="TARGETS"}
         new_non={e.event_id:e for e in b if e.event_type!="TARGETS"}
         for key in old_non.keys()|new_non.keys():
@@ -65,13 +89,15 @@ def compare_prefix(original, candidate):
                 px,py=dict(x.payload),dict(y.payload)
                 if json.loads(px["targets"])==json.loads(py["targets"]): counts["exact_target_weights"]+=1
                 if {k:Decimal(v) for k,v in json.loads(px["targets"]).items()}=={k:Decimal(v) for k,v in json.loads(py["targets"]).items()}: counts["exact_numeric_target_weights"]+=1
+                if x.event_date==LEGACY_TARGET_DATE and x in legacy and set(py)-set(px)=={"signal_scores"} and all(py[k]==v for k,v in px.items()):
+                    counts["legacy_schema_only_target_events"]+=1
                 if px!=py: target_payload_mismatches.append({"date":str(x.event_date),"strategy_id":spec.strategy_id,"fields":sorted(k for k in px.keys()|py.keys() if px.get(k)!=py.get(k))})
     return {"counts":counts,"mismatches":mismatches,"eligible_mismatches":eligible_mismatches,
             "target_payload_mismatches":sorted(target_payload_mismatches,key=lambda o:(o["date"],o["strategy_id"])),"dates":len(dates)}
 
 
-def replay(root,html,cache):
-    original=snapshot(root)
+def load_prefix_days(root,html,cache):
+    """Load checked source data for the existing sealed prefix; never mutate it."""
     result=audit(root,html,cache)
     require(not result["cache_files_rejected"],"rejected cache data")
     require(result["coverage"][0]["available_market_days"]==60,"initial warmup incomplete")
@@ -95,14 +121,34 @@ def replay(root,html,cache):
             days[p.stem]=read_json(p)
     required=[s for s in reference if min(days)<=s<=stop]
     require(set(required)==set(days),"missing original-prefix calendar")
-    data=ForwardMarketData([days[s] for s in sorted(days)])
     sealed=[s for s in required if s>=start]
     require(sealed==sorted(p.stem for p in (root/"runs").glob("*.json")),"sealed calendar mismatch")
+    return days,sealed
+
+
+ORIGINAL_LOOKBACK_DAYS = 180
+
+
+def point_in_time(days, session):
+    """Reproduce the original inclusive date window; never expose future rows."""
+    start=session-timedelta(days=ORIGINAL_LOOKBACK_DAYS)
+    subset=[d for s,d in sorted(days.items()) if start<=date.fromisoformat(s)<=session]
+    require(bool(subset),"no point-in-time inputs")
+    return ForwardMarketData(subset),start
+
+
+def replay(root,html,cache):
+    original=snapshot(root)
+    days,sealed=load_prefix_days(root,html,cache)
+    start,stop=sealed[0],sealed[-1]
+    reference=load_calendar()
     with tempfile.TemporaryDirectory(prefix="v11-sealed-replay-") as d:
         candidate=Path(d)
         store=ForwardStore(candidate)
         for session in sealed:
-            run_forward_day(data,date.fromisoformat(session),store)
+            as_of=date.fromisoformat(session)
+            data,_=point_in_time(days,as_of)
+            run_forward_day(data,as_of,store)
         comparison=compare_prefix(root,candidate)
         recon=reconcile(candidate,{s:reference[s] for s in sealed})
         require(recon["independent_index_full_match"],"candidate accounting reconciliation failed")
