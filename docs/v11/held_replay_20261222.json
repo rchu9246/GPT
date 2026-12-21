@@ -1,0 +1,329 @@
+{
+  "confirmed_sealed_days": 49,
+  "corporate_actions_certified": false,
+  "fills_created": 0,
+  "full_market_1218_missing": true,
+  "full_market_recovery": false,
+  "full_point_in_time_history_verified": false,
+  "full_report_history_dates": 53,
+  "held_quotes_verified": 45,
+  "held_receipt_sha256": "e8df29d75f969a1d28d2156a712cf17d5c994f93334e826b6a6acb1703c23e79",
+  "held_symbols": 45,
+  "indicative_sessions": [
+    {
+      "accounts": [
+        {
+          "cash": "83862.73159500",
+          "daily_pnl": "1396.15000000",
+          "fees_unchanged": "7088.26840500",
+          "indicative_equity": "891792.78159500",
+          "market_value": "807930.05",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_MONTHLY_V1"
+        },
+        {
+          "cash": "86756.89975375",
+          "daily_pnl": "13954.70000000",
+          "fees_unchanged": "20384.45024625",
+          "indicative_equity": "898091.69975375",
+          "market_value": "811334.80",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+        },
+        {
+          "cash": "83351.02860125",
+          "daily_pnl": "-3189.75000000",
+          "fees_unchanged": "7760.52139875",
+          "indicative_equity": "846242.27860125",
+          "market_value": "762891.25",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+        },
+        {
+          "cash": "90082.76465000",
+          "daily_pnl": "8041.75000000",
+          "fees_unchanged": "19195.13535000",
+          "indicative_equity": "881986.81465000",
+          "market_value": "791904.05",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "cash": "82614.50590500",
+          "daily_pnl": "9900.00000000",
+          "fees_unchanged": "7300.29409500",
+          "indicative_equity": "945783.00590500",
+          "market_value": "863168.50",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_MONTHLY_V1"
+        },
+        {
+          "cash": "136025.98656500",
+          "daily_pnl": "3734.00000000",
+          "fees_unchanged": "23100.21343500",
+          "indicative_equity": "879918.98656500",
+          "market_value": "743893.00",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+        },
+        {
+          "cash": "80886.80453625",
+          "daily_pnl": "-4337.30000000",
+          "fees_unchanged": "7940.34546375",
+          "indicative_equity": "866543.80453625",
+          "market_value": "785657.00",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+        },
+        {
+          "cash": "232662.71311125",
+          "daily_pnl": "8667.80000000",
+          "fees_unchanged": "22600.23688875",
+          "indicative_equity": "888020.41311125",
+          "market_value": "655357.70",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+        },
+        {
+          "cash": "87705.20166375",
+          "daily_pnl": "-2714.75000000",
+          "fees_unchanged": "8529.24833625",
+          "indicative_equity": "910705.05166375",
+          "market_value": "822999.85",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+        },
+        {
+          "cash": "90563.38834625",
+          "daily_pnl": "7020.45000000",
+          "fees_unchanged": "22152.66165375",
+          "indicative_equity": "918364.38834625",
+          "market_value": "827801.00",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "cash": "82614.50590500",
+          "daily_pnl": "9900.00000000",
+          "fees_unchanged": "7300.29409500",
+          "indicative_equity": "945783.00590500",
+          "market_value": "863168.50",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_MONTHLY_V1"
+        },
+        {
+          "cash": "130033.70512875",
+          "daily_pnl": "7974.00000000",
+          "fees_unchanged": "22987.74487125",
+          "indicative_equity": "842131.20512875",
+          "market_value": "712097.50",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+        },
+        {
+          "cash": "380658.85311500",
+          "daily_pnl": "4572.20000000",
+          "fees_unchanged": "8093.04688500",
+          "indicative_equity": "911484.15311500",
+          "market_value": "530825.30",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+        },
+        {
+          "cash": "90435.37475875",
+          "daily_pnl": "6128.70000000",
+          "fees_unchanged": "18732.77524125",
+          "indicative_equity": "917007.17475875",
+          "market_value": "826571.80",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+        },
+        {
+          "cash": "323153.68986500",
+          "daily_pnl": "4520.95000000",
+          "fees_unchanged": "8488.41013500",
+          "indicative_equity": "894735.93986500",
+          "market_value": "571582.25",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+        },
+        {
+          "cash": "118270.44234000",
+          "daily_pnl": "4477.00000000",
+          "fees_unchanged": "17073.65766000",
+          "indicative_equity": "912123.64234000",
+          "market_value": "793853.20",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+        },
+        {
+          "cash": "490252.73254625",
+          "daily_pnl": "-232.00000000",
+          "fees_unchanged": "7523.21745375",
+          "indicative_equity": "995141.73254625",
+          "market_value": "504889.00",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+        },
+        {
+          "cash": "95014.03314750",
+          "daily_pnl": "8783.00000000",
+          "fees_unchanged": "19052.86685250",
+          "indicative_equity": "969668.53314750",
+          "market_value": "874654.50",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+        }
+      ],
+      "date": "2026-12-18",
+      "fills": 0,
+      "indicative_equity": "16315524.61153375",
+      "indicative_net_pnl": "-1684475.38846625",
+      "qualification_days_added": 0,
+      "scope": "HELD_QUOTES_ONLY_NOT_FULL_MARKET",
+      "sealed": false
+    },
+    {
+      "accounts": [
+        {
+          "cash": "83862.73159500",
+          "daily_pnl": "16534.80000000",
+          "fees_unchanged": "7088.26840500",
+          "indicative_equity": "908327.58159500",
+          "market_value": "824464.85",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_MONTHLY_V1"
+        },
+        {
+          "cash": "86756.89975375",
+          "daily_pnl": "11477.80000000",
+          "fees_unchanged": "20384.45024625",
+          "indicative_equity": "909569.49975375",
+          "market_value": "822812.60",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+        },
+        {
+          "cash": "83351.02860125",
+          "daily_pnl": "18220.50000000",
+          "fees_unchanged": "7760.52139875",
+          "indicative_equity": "864462.77860125",
+          "market_value": "781111.75",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+        },
+        {
+          "cash": "90082.76465000",
+          "daily_pnl": "18390.75000000",
+          "fees_unchanged": "19195.13535000",
+          "indicative_equity": "900377.56465000",
+          "market_value": "810294.80",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "cash": "82614.50590500",
+          "daily_pnl": "19879.50000000",
+          "fees_unchanged": "7300.29409500",
+          "indicative_equity": "965662.50590500",
+          "market_value": "883048.00",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_MONTHLY_V1"
+        },
+        {
+          "cash": "136025.98656500",
+          "daily_pnl": "-1780.00000000",
+          "fees_unchanged": "23100.21343500",
+          "indicative_equity": "878138.98656500",
+          "market_value": "742113.00",
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+        },
+        {
+          "cash": "80886.80453625",
+          "daily_pnl": "15980.40000000",
+          "fees_unchanged": "7940.34546375",
+          "indicative_equity": "882524.20453625",
+          "market_value": "801637.40",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+        },
+        {
+          "cash": "232662.71311125",
+          "daily_pnl": "11465.20000000",
+          "fees_unchanged": "22600.23688875",
+          "indicative_equity": "899485.61311125",
+          "market_value": "666822.90",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+        },
+        {
+          "cash": "87705.20166375",
+          "daily_pnl": "16554.50000000",
+          "fees_unchanged": "8529.24833625",
+          "indicative_equity": "927259.55166375",
+          "market_value": "839554.35",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+        },
+        {
+          "cash": "90563.38834625",
+          "daily_pnl": "22804.70000000",
+          "fees_unchanged": "22152.66165375",
+          "indicative_equity": "941169.08834625",
+          "market_value": "850605.70",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "cash": "82614.50590500",
+          "daily_pnl": "19879.50000000",
+          "fees_unchanged": "7300.29409500",
+          "indicative_equity": "965662.50590500",
+          "market_value": "883048.00",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_MONTHLY_V1"
+        },
+        {
+          "cash": "130033.70512875",
+          "daily_pnl": "-4448.00000000",
+          "fees_unchanged": "22987.74487125",
+          "indicative_equity": "837683.20512875",
+          "market_value": "707649.50",
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+        },
+        {
+          "cash": "380658.85311500",
+          "daily_pnl": "-369.60000000",
+          "fees_unchanged": "8093.04688500",
+          "indicative_equity": "911114.55311500",
+          "market_value": "530455.70",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+        },
+        {
+          "cash": "90435.37475875",
+          "daily_pnl": "-2516.20000000",
+          "fees_unchanged": "18732.77524125",
+          "indicative_equity": "914490.97475875",
+          "market_value": "824055.60",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+        },
+        {
+          "cash": "323153.68986500",
+          "daily_pnl": "6358.60000000",
+          "fees_unchanged": "8488.41013500",
+          "indicative_equity": "901094.53986500",
+          "market_value": "577940.85",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+        },
+        {
+          "cash": "118270.44234000",
+          "daily_pnl": "2396.35000000",
+          "fees_unchanged": "17073.65766000",
+          "indicative_equity": "914519.99234000",
+          "market_value": "796249.55",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+        },
+        {
+          "cash": "490252.73254625",
+          "daily_pnl": "-3246.00000000",
+          "fees_unchanged": "7523.21745375",
+          "indicative_equity": "991895.73254625",
+          "market_value": "501643.00",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+        },
+        {
+          "cash": "95014.03314750",
+          "daily_pnl": "-1873.00000000",
+          "fees_unchanged": "19052.86685250",
+          "indicative_equity": "967795.53314750",
+          "market_value": "872781.50",
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+        }
+      ],
+      "date": "2026-12-21",
+      "fills": 0,
+      "indicative_equity": "16481234.41153375",
+      "indicative_net_pnl": "-1518765.58846625",
+      "qualification_days_added": 0,
+      "rebalance_strategies_blocked": 9,
+      "scope": "FROZEN_POSITIONS_ONLY_REBALANCE_NOT_RUN",
+      "sealed": false
+    }
+  ],
+  "production_recovery_authorized": false,
+  "qualification_days_added": 0,
+  "source_files_unchanged": 171,
+  "status": "HELD_POSITION_PREVIEW_ONLY"
+}
