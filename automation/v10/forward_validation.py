@@ -200,10 +200,10 @@ def run_forward_day(data: ForwardMarketData, business_date: date, store: Forward
         raise RuntimeError("complete authoritative market day unavailable")
     store.initialize(business_date)
     evidence_path=store.root/"market_evidence"/f"{business_date}.json"
-    if not evidence_path.exists():
-        ForwardStore._write_once(evidence_path, data.days[business_date])
     existing_manifest = store.runs/f"{business_date.isoformat()}.json"
     if existing_manifest.exists():
+        if not evidence_path.exists():
+            ForwardStore._write_once(evidence_path, data.days[business_date])
         existing=json.loads(existing_manifest.read_text(encoding="utf-8"))
         if existing["strategy_registry_fingerprint"] != REGISTRY_FINGERPRINT:
             raise RuntimeError("run registry fingerprint mismatch")
@@ -214,6 +214,29 @@ def run_forward_day(data: ForwardMarketData, business_date: date, store: Forward
     completed=store.completed_dates()
     if completed and business_date < completed[-1]:
         raise RuntimeError("historical backfill rejected")
+    # Fail closed across every account before writing any new market evidence or fills.
+    # A missing held quote is not a zero, a last-price carry, or permission to skip a session.
+    prior_sealed=completed[-1] if completed else None
+    missing={}
+    unsealed={}
+    available=data.bars_by_date[business_date]
+    for spec in SHADOW_STRATEGY_REGISTRY:
+        ledger,_=store.ledger(spec)
+        dates=sorted({e.event_date.isoformat() for e in ledger.events
+                      if prior_sealed is None or e.event_date > prior_sealed})
+        if dates:
+            unsealed[spec.strategy_id]=dates
+        state=replay_account(ledger.events,INITIAL_CASH)
+        absent=sorted(symbol for symbol,quantity in state.positions if quantity and symbol not in available)
+        if absent:
+            missing[spec.strategy_id]=absent
+    if missing or unsealed:
+        raise RuntimeError("FORWARD_PREFLIGHT_BLOCKED "+json.dumps({
+            "business_date":business_date.isoformat(),
+            "missing_held_quotes":missing,"unsealed_ledger_dates":unsealed
+        },sort_keys=True))
+    if not evidence_path.exists():
+        ForwardStore._write_once(evidence_path, data.days[business_date])
     eligible, excluded=data.eligibility(business_date)
     if not eligible:
         raise RuntimeError("eligible universe is empty")
@@ -222,6 +245,7 @@ def run_forward_day(data: ForwardMarketData, business_date: date, store: Forward
     if prior and any(prior < d < business_date and len(data.bars_by_date[d]) >= 500 for d in data.days):
         raise RuntimeError("intermediate tradable sessions must be processed first")
     accounts=[]; top_output=[]; total_fills=total_events=0
+    staged_ledgers=[]
     for spec in SHADOW_STRATEGY_REGISTRY:
         ledger,path=store.ledger(spec)
         state=replay_account(ledger.events,INITIAL_CASH)
@@ -285,7 +309,7 @@ def run_forward_day(data: ForwardMarketData, business_date: date, store: Forward
                 "targets":json.dumps(targets,separators=(",",":"),sort_keys=True),
                 "signal_scores":json.dumps({s:str(scores[s]) for s in targets},sort_keys=True),
                 "spec_fingerprint":spec.spec_fingerprint})
-        ledger.persist(path)
+        staged_ledgers.append((ledger,path))
         fills=[dict(e.payload)["fill_id"] for e in ledger.events if e.event_type=="PAPER_FILL" and e.event_date==business_date]
         state=replay_account(ledger.events,INITIAL_CASH)
         closes={s:b.close for s,b in data.bars_by_date[business_date].items()}
@@ -368,6 +392,10 @@ def run_forward_day(data: ForwardMarketData, business_date: date, store: Forward
     benchmark_ledger=AppendOnlyLedger.load(benchmark_ledger_path) if benchmark_ledger_path.exists() else AppendOnlyLedger()
     benchmark_event_id=hashlib.sha256(f"BENCHMARK|{business_date}|{benchmark}".encode()).hexdigest()
     benchmark_ledger.append(benchmark_event_id,"BENCHMARK_MARK",business_date,{"twse_index":benchmark,"cash_return":0})
+    # Finish calculations for every account before any ledger persistence.
+    # A process crash during append still requires explicit reconciliation before resuming.
+    for ledger,path in staged_ledgers:
+        ledger.persist(path)
     benchmark_ledger.persist(benchmark_ledger_path)
     run_id=hashlib.sha256(f"FORWARD_SHADOW|{business_date}|{REGISTRY_FINGERPRINT}".encode()).hexdigest()
     reasons={r:sum(r in rs for rs in excluded.values()) for r in sorted({x for rs in excluded.values() for x in rs})}
