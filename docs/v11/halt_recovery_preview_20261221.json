@@ -1,0 +1,191 @@
+{
+  "accounts": [
+    {
+      "cash": "136025.98656500",
+      "indicative_daily_pnl": "10906.50000000",
+      "indicative_equity": "862943.98656500",
+      "market_value": "726918.00",
+      "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+    },
+    {
+      "cash": "82614.50590500",
+      "indicative_daily_pnl": "15783.50000000",
+      "indicative_equity": "890837.00590500",
+      "market_value": "808222.50",
+      "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_MONTHLY_V1"
+    },
+    {
+      "cash": "86756.89975375",
+      "indicative_daily_pnl": "8707.50000000",
+      "indicative_equity": "871376.99975375",
+      "market_value": "784620.10",
+      "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+    },
+    {
+      "cash": "83862.73159500",
+      "indicative_daily_pnl": "11391.50000000",
+      "indicative_equity": "860129.08159500",
+      "market_value": "776266.35",
+      "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_MONTHLY_V1"
+    },
+    {
+      "cash": "90082.76465000",
+      "indicative_daily_pnl": "8594.85000000",
+      "indicative_equity": "859230.21465000",
+      "market_value": "769147.45",
+      "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+    },
+    {
+      "cash": "83351.02860125",
+      "indicative_daily_pnl": "14532.40000000",
+      "indicative_equity": "825971.47860125",
+      "market_value": "742620.45",
+      "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+    },
+    {
+      "cash": "130033.70512875",
+      "indicative_daily_pnl": "9240.00000000",
+      "indicative_equity": "824458.20512875",
+      "market_value": "694424.50",
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+    },
+    {
+      "cash": "82614.50590500",
+      "indicative_daily_pnl": "15783.50000000",
+      "indicative_equity": "890837.00590500",
+      "market_value": "808222.50",
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_MONTHLY_V1"
+    },
+    {
+      "cash": "232662.71311125",
+      "indicative_daily_pnl": "6035.50000000",
+      "indicative_equity": "862460.61311125",
+      "market_value": "629797.90",
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+    },
+    {
+      "cash": "80886.80453625",
+      "indicative_daily_pnl": "14136.10000000",
+      "indicative_equity": "830900.80453625",
+      "market_value": "750014.00",
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+    },
+    {
+      "cash": "90563.38834625",
+      "indicative_daily_pnl": "15696.80000000",
+      "indicative_equity": "900081.78834625",
+      "market_value": "809518.40",
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+    },
+    {
+      "cash": "87705.20166375",
+      "indicative_daily_pnl": "14553.00000000",
+      "indicative_equity": "889965.45166375",
+      "market_value": "802260.25",
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+    },
+    {
+      "cash": "95014.03314750",
+      "indicative_daily_pnl": "5508.50000000",
+      "indicative_equity": "953351.53314750",
+      "market_value": "858337.50",
+      "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+    },
+    {
+      "cash": "490252.73254625",
+      "indicative_daily_pnl": "9221.00000000",
+      "indicative_equity": "983911.73254625",
+      "market_value": "493659.00",
+      "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+    },
+    {
+      "cash": "90435.37475875",
+      "indicative_daily_pnl": "7724.40000000",
+      "indicative_equity": "907548.97475875",
+      "market_value": "817113.60",
+      "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+    },
+    {
+      "cash": "380658.85311500",
+      "indicative_daily_pnl": "8999.50000000",
+      "indicative_equity": "895897.95311500",
+      "market_value": "515239.10",
+      "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+    },
+    {
+      "cash": "118270.44234000",
+      "indicative_daily_pnl": "985.30000000",
+      "indicative_equity": "901055.89234000",
+      "market_value": "782785.45",
+      "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+    },
+    {
+      "cash": "323153.68986500",
+      "indicative_daily_pnl": "5376.65000000",
+      "indicative_equity": "879644.28986500",
+      "market_value": "556490.60",
+      "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+    }
+  ],
+  "affected_positions": [
+    {
+      "indicative_price": "496.00",
+      "indicative_value": "39680.00",
+      "shares": 80,
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1",
+      "symbol": "6957",
+      "valuation_status": "HALTED_INDICATIVE_PRIOR_CLOSE"
+    },
+    {
+      "indicative_price": "496.00",
+      "indicative_value": "43152.00",
+      "shares": 87,
+      "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1",
+      "symbol": "6957",
+      "valuation_status": "HALTED_INDICATIVE_PRIOR_CLOSE"
+    }
+  ],
+  "aggregate_indicative_equity": "15890603.01153375",
+  "aggregate_indicative_pnl": "-2109396.98846625",
+  "aggregate_indicative_return": "-0.1171887215814583333333333333",
+  "archive_delta": {
+    "added": [
+      "market_evidence/2026-12-16.json"
+    ],
+    "candidate_files": 171,
+    "changed": [],
+    "original_files": 170,
+    "removed": []
+  },
+  "artifact_sha256": {
+    "failed": "32857d385810b2a34dc19c1925bb4d83dff7147d1db21d8984e44a6f7c0bb220",
+    "success": "278924a9e0911662b5d44f4e4fe8af48413ddbc9f515e19adfbac7653309d7cd"
+  },
+  "confirmed_sealed_days": 49,
+  "corporate_actions_certified": false,
+  "fills_created": 0,
+  "full_signal_replay_verified": false,
+  "hypothetical_order_checks": {
+    "halt": {
+      "fill_created": false,
+      "status": "DEFERRED_CONFIRMED_HALT",
+      "target_consumed": false
+    },
+    "resume": {
+      "fill_created": false,
+      "open": "525.00",
+      "session": "2026-12-17",
+      "status": "FIRST_TRADABLE_OPEN_OBSERVED_NO_FILL",
+      "target_consumed": false
+    }
+  },
+  "market_evidence_days": 50,
+  "minimum_factor_history": 60,
+  "paper_only": true,
+  "pending_targets": 0,
+  "production_recovery_authorized": false,
+  "qualification_days_added": 0,
+  "read_only_snapshot_files_verified": 171,
+  "session": "2026-12-16",
+  "status": "HALT_RECOVERY_PREVIEW_PASS_NOT_SEALED"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "authority": "TWSE_OFFICIAL_MANUALLY_REVIEWED",
+  "symbol": "6957",
+  "halt_session": "2026-12-16",
+  "resume_session": "2026-12-17",
+  "halt_announcement": "1151703676",
+  "halt_announcement_date": "2026-12-15",
+  "resume_announcement": "1151703691",
+  "resume_announcement_date": "2026-12-16",
+  "halt_url": "https://www.twse.com.tw/zh/announcement/announcement/detail.html?B70EE1EDF87211F19A80005056BE3760=",
+  "resume_url": "https://www.twse.com.tw/zh/announcement/announcement/detail.html?C4841E53F93D11F19A80005056BE3760=",
+  "prior_session": "2026-12-15",
+  "prior_quote": {"open":"499.00","high":"511.00","low":"489.00","close":"496.00","volume":547655},
+  "halt_quote": {"open":null,"high":null,"low":null,"close":null,"volume":0},
+  "resume_quote": {"open":"525.00","high":"525.00","low":"446.50","close":"446.50","volume":1244200},
+  "prior_quote_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261215&response=html&type=ALLBUT0999",
+  "halt_quote_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999",
+  "resume_quote_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261217&response=html&type=ALLBUT0999",
+  "prior_evidence_sha256": "882ec3c539ff86b15bead04b8471b5c2ede2304d370c9059ea611e741b160631",
+  "halt_evidence_sha256": "a65ca7e42302408bf60893a1a00713c70ac5b690b1026703a8bae0e6853085ae",
+  "review_date": "2026-12-21"
+}
