@@ -1,0 +1,42 @@
+{
+  "provider": "TWSE_OFFICIAL_HTML",
+  "reports": {
+    "2026-09-30": {
+      "benchmark": "47940.13",
+      "rows": 1382,
+      "sha256": "276635b468cfd4e26513eee8c06294abdd94f7ef628520d86e22b84940ad38ae",
+      "tradable_quotes": 1087,
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260930&response=html&type=ALLBUT0999"
+    },
+    "2026-12-15": {
+      "benchmark": "36102.06",
+      "rows": 1400,
+      "sha256": "40ce4c8824a30ff8501af869f6749479298bb0c130201e7e4cd20c16c9641912",
+      "tradable_quotes": 1080,
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261215&response=html&type=ALLBUT0999"
+    },
+    "2026-12-16": {
+      "benchmark": "36866.52",
+      "rows": 1400,
+      "sha256": "f82e29f34a9dda1f57a81b7dacd284f44e1cf5887745079943541e388b3d8762",
+      "tradable_quotes": 1089,
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261216&response=html&type=ALLBUT0999"
+    },
+    "2026-12-17": {
+      "benchmark": "38267.23",
+      "rows": 1401,
+      "sha256": "8b802e59582a2b3c11246313c67aec8500a1a10af7230da4bd29f3f192bad73b",
+      "tradable_quotes": 1086,
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261217&response=html&type=ALLBUT0999"
+    },
+    "2026-12-21": {
+      "benchmark": "39520.69",
+      "rows": 1405,
+      "sha256": "be981056723d721c95a24d1cda52f73be4713faf7acaedb28f56f4c8f61017d6",
+      "tradable_quotes": 1091,
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261221&response=html&type=ALLBUT0999"
+    }
+  },
+  "reviewed_on": "2026-12-21",
+  "schema_version": 1
+}
