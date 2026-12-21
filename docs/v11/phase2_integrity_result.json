@@ -1,0 +1,51 @@
+{
+  "account_chains": 18,
+  "account_day_checks": 882,
+  "aggregate": {
+    "benchmark_independently_verified": false,
+    "costs": "255303.38846625",
+    "data_date": "2026-12-15",
+    "equity": "15707426.51153375",
+    "group_returns": {
+      "H1_EQUAL_FACTOR": "-0.1499045804883333333333333333",
+      "H2_TREND_MOMENTUM": "-0.146123505218125",
+      "H3_RISK_ADJUSTED": "-0.08606749570458333333333333333"
+    },
+    "initial_capital": "18000000",
+    "net_pnl": "-2292573.48846625",
+    "net_return": "-0.1273651938036805555555555556",
+    "paper_only": true,
+    "profitable_strategies": 0,
+    "promotion_authorized": false,
+    "real_money_trading": false,
+    "reported_benchmark_return": "-0.2737763326550268305223442852",
+    "status": "REPORTED_MANIFEST_ARITHMETIC_ONLY",
+    "strategy_count": 18,
+    "trading_days": 49
+  },
+  "benchmark_chain": true,
+  "corporate_actions_certified": false,
+  "independent_index_full_match": true,
+  "independent_index_matches": 49,
+  "index_mismatches": [],
+  "index_reference_missing_sessions": [],
+  "ledger_events": 4321,
+  "missing_held_quotes_on_unsealed_market_evidence": {
+    "2026-12-16": {
+      "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1": [
+        "6957"
+      ],
+      "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1": [
+        "6957"
+      ]
+    }
+  },
+  "promotion_authorized": false,
+  "sealed_days": 49,
+  "status": "SEALED_ACCOUNT_RECONCILIATION_PASS",
+  "stock_prices_independently_certified": false,
+  "unsealed_market_evidence": [
+    "2026-12-16"
+  ],
+  "verified_sealed_fills": 2000
+}
