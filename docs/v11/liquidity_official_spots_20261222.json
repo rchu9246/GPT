@@ -1,0 +1,92 @@
+[
+  {
+    "date": "2026-09-17",
+    "symbol": "6257",
+    "volume": 19035481,
+    "actual_turnover": "4230162286",
+    "close": "222.50",
+    "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260917&response=html&type=ALLBUT0999",
+    "line": 1434
+  },
+  {
+    "date": "2026-09-17",
+    "symbol": "9904",
+    "volume": 14262042,
+    "actual_turnover": "352045698",
+    "close": "24.80",
+    "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260917&response=html&type=ALLBUT0999",
+    "line": 1676
+  },
+  {
+    "date": "2026-09-29",
+    "symbol": "5876",
+    "volume": 6497420,
+    "actual_turnover": "317746191",
+    "close": "48.85",
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260929&response=html&type=ALLBUT0999",
+    "line": 1379
+  },
+  {
+    "date": "2026-09-29",
+    "symbol": "8150",
+    "volume": 53281367,
+    "actual_turnover": "5692988965",
+    "close": "104.50",
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260929&response=html&type=ALLBUT0999",
+    "line": 1623
+  },
+  {
+    "date": "2026-09-30",
+    "symbol": "2347",
+    "volume": 3253120,
+    "actual_turnover": "308915437",
+    "close": "94.90",
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260930&response=html&type=ALLBUT0999",
+    "line": 881
+  },
+  {
+    "date": "2026-09-30",
+    "symbol": "2395",
+    "volume": 2193924,
+    "actual_turnover": "1605736089",
+    "close": "726.00",
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260930&response=html&type=ALLBUT0999",
+    "line": 917
+  },
+  {
+    "date": "2026-10-12",
+    "symbol": "2468",
+    "volume": 6046149,
+    "actual_turnover": "266222851",
+    "close": "44.70",
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261012&response=html&type=ALLBUT0999",
+    "line": 971
+  },
+  {
+    "date": "2026-10-12",
+    "symbol": "6214",
+    "volume": 1367768,
+    "actual_turnover": "263465333",
+    "close": "193.00",
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261012&response=html&type=ALLBUT0999",
+    "line": 1420
+  },
+  {
+    "date": "2026-10-13",
+    "symbol": "2801",
+    "volume": 18504731,
+    "actual_turnover": "524509762",
+    "close": "28.45",
+    "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261013&response=html&type=ALLBUT0999",
+    "line": 1062
+  },
+  {
+    "date": "2026-10-13",
+    "symbol": "2884",
+    "volume": 27329528,
+    "actual_turnover": "1262146751",
+    "close": "46.50",
+    "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261013&response=html&type=ALLBUT0999",
+    "line": 1088
+  }
+]
