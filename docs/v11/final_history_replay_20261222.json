@@ -1,0 +1,2124 @@
+{
+  "intake": {
+    "checked": {
+      "2026-04-10": {
+        "independent_index_match": false,
+        "quotes": 1072,
+        "raw_official_source_verified": false
+      },
+      "2026-04-13": {
+        "independent_index_match": false,
+        "quotes": 1069,
+        "raw_official_source_verified": false
+      },
+      "2026-04-14": {
+        "independent_index_match": false,
+        "quotes": 1073,
+        "raw_official_source_verified": false
+      },
+      "2026-04-15": {
+        "independent_index_match": false,
+        "quotes": 1073,
+        "raw_official_source_verified": false
+      },
+      "2026-04-16": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-04-17": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-04-20": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-04-21": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-04-22": {
+        "independent_index_match": false,
+        "quotes": 1073,
+        "raw_official_source_verified": false
+      },
+      "2026-04-23": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-04-24": {
+        "independent_index_match": false,
+        "quotes": 1073,
+        "raw_official_source_verified": false
+      },
+      "2026-04-27": {
+        "independent_index_match": false,
+        "quotes": 1069,
+        "raw_official_source_verified": false
+      },
+      "2026-04-28": {
+        "independent_index_match": false,
+        "quotes": 1072,
+        "raw_official_source_verified": false
+      },
+      "2026-04-29": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-04-30": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-05-04": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-05-05": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-05-06": {
+        "independent_index_match": false,
+        "quotes": 1075,
+        "raw_official_source_verified": false
+      },
+      "2026-05-07": {
+        "independent_index_match": false,
+        "quotes": 1076,
+        "raw_official_source_verified": false
+      },
+      "2026-05-08": {
+        "independent_index_match": false,
+        "quotes": 1075,
+        "raw_official_source_verified": false
+      },
+      "2026-05-11": {
+        "independent_index_match": false,
+        "quotes": 1077,
+        "raw_official_source_verified": false
+      },
+      "2026-05-12": {
+        "independent_index_match": false,
+        "quotes": 1076,
+        "raw_official_source_verified": false
+      },
+      "2026-05-13": {
+        "independent_index_match": false,
+        "quotes": 1074,
+        "raw_official_source_verified": false
+      },
+      "2026-05-14": {
+        "independent_index_match": false,
+        "quotes": 1076,
+        "raw_official_source_verified": false
+      },
+      "2026-05-15": {
+        "independent_index_match": false,
+        "quotes": 1075,
+        "raw_official_source_verified": false
+      },
+      "2026-05-18": {
+        "independent_index_match": false,
+        "quotes": 1077,
+        "raw_official_source_verified": false
+      },
+      "2026-05-19": {
+        "independent_index_match": false,
+        "quotes": 1076,
+        "raw_official_source_verified": false
+      },
+      "2026-05-20": {
+        "independent_index_match": false,
+        "quotes": 1076,
+        "raw_official_source_verified": false
+      },
+      "2026-05-21": {
+        "independent_index_match": false,
+        "quotes": 1077,
+        "raw_official_source_verified": false
+      },
+      "2026-05-22": {
+        "independent_index_match": false,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-05-25": {
+        "independent_index_match": false,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-05-26": {
+        "independent_index_match": false,
+        "quotes": 1081,
+        "raw_official_source_verified": false
+      },
+      "2026-05-27": {
+        "independent_index_match": false,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-05-28": {
+        "independent_index_match": false,
+        "quotes": 1081,
+        "raw_official_source_verified": false
+      },
+      "2026-05-29": {
+        "independent_index_match": false,
+        "quotes": 1081,
+        "raw_official_source_verified": false
+      },
+      "2026-06-01": {
+        "independent_index_match": true,
+        "quotes": 1082,
+        "raw_official_source_verified": false
+      },
+      "2026-06-02": {
+        "independent_index_match": true,
+        "quotes": 1082,
+        "raw_official_source_verified": false
+      },
+      "2026-06-03": {
+        "independent_index_match": true,
+        "quotes": 1082,
+        "raw_official_source_verified": false
+      },
+      "2026-06-04": {
+        "independent_index_match": true,
+        "quotes": 1079,
+        "raw_official_source_verified": false
+      },
+      "2026-06-05": {
+        "independent_index_match": true,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-06-08": {
+        "independent_index_match": true,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-06-09": {
+        "independent_index_match": true,
+        "quotes": 1081,
+        "raw_official_source_verified": false
+      },
+      "2026-06-10": {
+        "independent_index_match": true,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-06-11": {
+        "independent_index_match": true,
+        "quotes": 1081,
+        "raw_official_source_verified": false
+      },
+      "2026-06-12": {
+        "independent_index_match": true,
+        "quotes": 1079,
+        "raw_official_source_verified": false
+      },
+      "2026-06-15": {
+        "independent_index_match": true,
+        "quotes": 1079,
+        "raw_official_source_verified": false
+      },
+      "2026-06-16": {
+        "independent_index_match": true,
+        "quotes": 1082,
+        "raw_official_source_verified": false
+      },
+      "2026-06-17": {
+        "independent_index_match": true,
+        "quotes": 1079,
+        "raw_official_source_verified": false
+      },
+      "2026-06-18": {
+        "independent_index_match": true,
+        "quotes": 1079,
+        "raw_official_source_verified": false
+      },
+      "2026-06-22": {
+        "independent_index_match": true,
+        "quotes": 1081,
+        "raw_official_source_verified": false
+      },
+      "2026-06-23": {
+        "independent_index_match": true,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-06-24": {
+        "independent_index_match": true,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-06-25": {
+        "independent_index_match": true,
+        "quotes": 1077,
+        "raw_official_source_verified": false
+      },
+      "2026-06-26": {
+        "independent_index_match": true,
+        "quotes": 1078,
+        "raw_official_source_verified": false
+      },
+      "2026-06-29": {
+        "independent_index_match": true,
+        "quotes": 1077,
+        "raw_official_source_verified": false
+      },
+      "2026-06-30": {
+        "independent_index_match": true,
+        "quotes": 1080,
+        "raw_official_source_verified": false
+      },
+      "2026-09-30": {
+        "independent_index_match": true,
+        "quotes": 1087,
+        "raw_official_source_verified": false
+      }
+    },
+    "corporate_actions_certified": false,
+    "december_18_cache_found": false,
+    "december_18_held_quotes_match": false,
+    "expected_early_sessions": 58,
+    "missing_early_sessions": [
+      "2026-04-08",
+      "2026-04-09"
+    ],
+    "production_recovery_authorized": false,
+    "qualification_days_added": 0,
+    "raw_source_certified": false,
+    "recovered_early_sessions": 56,
+    "september_30_cache_found": true,
+    "september_30_html_comparison": {
+      "cache_only": [],
+      "changed": [],
+      "html_only": []
+    },
+    "verified_supplement_files": 57
+  },
+  "production_recovery_authorized": false,
+  "qualification_days_added": 0,
+  "replay": {
+    "cache_raw_source_verified": false,
+    "comparison": {
+      "candidate_equity": "15707426.51153375",
+      "candidate_reconciled_fills": 2000,
+      "counts": {
+        "account_days": 882,
+        "exact_cash": 882,
+        "exact_eligible_counts": 49,
+        "exact_equity": 882,
+        "exact_fees": 882,
+        "exact_fill_lists": 882,
+        "exact_ledger_chains": 0,
+        "exact_ledger_chains_after_legacy_projection": 3,
+        "exact_non_target_events": 4195,
+        "exact_numeric_target_weights": 126,
+        "exact_positions": 882,
+        "exact_target_events": 79,
+        "exact_target_weights": 126,
+        "legacy_schema_only_target_events": 18,
+        "non_target_events_compared": 4195,
+        "target_events_compared": 126
+      },
+      "dates": 49,
+      "eligible_mismatches": [],
+      "mismatches": [],
+      "target_payload_mismatches": [
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+        },
+        {
+          "date": "2026-10-05",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-12",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-12",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-19",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-27",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-27",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-27",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-27",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-27",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-10-27",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+        },
+        {
+          "date": "2026-11-02",
+          "fields": [
+            "signal_scores"
+          ],
+          "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+        }
+      ]
+    },
+    "corporate_actions_certified": false,
+    "new_official_fills": 0,
+    "original_files_unchanged": 171,
+    "original_sealed_days": 49,
+    "production_recovery_authorized": false,
+    "qualification_days_added": 0,
+    "source_market_days_through_last_seal": 170,
+    "source_warmup_days": 121,
+    "status": "SEALED_PREFIX_REPLAY_CANDIDATE_ONLY"
+  },
+  "signals": {
+    "corporate_actions_certified": false,
+    "daily": [
+      {
+        "available_first_session": "2026-04-10",
+        "candidate_eligible": 386,
+        "date": "2026-10-05",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 386,
+        "original_query_start": "2026-04-08",
+        "pre_reviewed_calendar_gap": true
+      },
+      {
+        "available_first_session": "2026-04-10",
+        "candidate_eligible": 389,
+        "date": "2026-10-06",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 389,
+        "original_query_start": "2026-04-09",
+        "pre_reviewed_calendar_gap": true
+      },
+      {
+        "available_first_session": "2026-04-10",
+        "candidate_eligible": 392,
+        "date": "2026-10-07",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.9053708439897698209718670077",
+            "factor": "liquidity",
+            "original": "0.9028132992327365728900255754",
+            "symbol": "8150"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 1
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 392,
+        "original_query_start": "2026-04-10",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-13",
+        "candidate_eligible": 391,
+        "date": "2026-10-08",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.9",
+            "factor": "liquidity",
+            "original": "0.8974358974358974358974358974",
+            "symbol": "6257"
+          },
+          {
+            "candidate": "0.8051282051282051282051282051",
+            "factor": "liquidity",
+            "original": "0.8025641025641025641025641026",
+            "symbol": "2395"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 391,
+        "original_query_start": "2026-04-11",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-15",
+        "candidate_eligible": 394,
+        "date": "2026-10-12",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.9007633587786259541984732824",
+            "factor": "liquidity",
+            "original": "0.8982188295165394402035623410",
+            "symbol": "6257"
+          },
+          {
+            "candidate": "0.7073791348600508905852417303",
+            "factor": "liquidity",
+            "original": "0.7048346055979643765903307888",
+            "symbol": "6834"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 394,
+        "original_query_start": "2026-04-15",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-16",
+        "candidate_eligible": 399,
+        "date": "2026-10-13",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.7010050251256281407035175879",
+            "factor": "liquidity",
+            "original": "0.6959798994974874371859296482",
+            "symbol": "6834"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 1
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 399,
+        "original_query_start": "2026-04-16",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-17",
+        "candidate_eligible": 400,
+        "date": "2026-10-14",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.6942355889724310776942355890",
+            "factor": "liquidity",
+            "original": "0.6917293233082706766917293233",
+            "symbol": "6834"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 1
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 400,
+        "original_query_start": "2026-04-17",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-20",
+        "candidate_eligible": 405,
+        "date": "2026-10-15",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.5049504950495049504950495050",
+            "factor": "liquidity",
+            "original": "0.5024752475247524752475247525",
+            "symbol": "2347"
+          },
+          {
+            "candidate": "0.4801980198019801980198019802",
+            "factor": "liquidity",
+            "original": "0.4777227722772277227722772277",
+            "symbol": "5876"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 405,
+        "original_query_start": "2026-04-18",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-20",
+        "candidate_eligible": 406,
+        "date": "2026-10-16",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.8617283950617283950617283951",
+            "factor": "liquidity",
+            "original": "0.8592592592592592592592592593",
+            "symbol": "6278"
+          },
+          {
+            "candidate": "0.6962962962962962962962962963",
+            "factor": "liquidity",
+            "original": "0.6938271604938271604938271605",
+            "symbol": "4938"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 406,
+        "original_query_start": "2026-04-19",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-22",
+        "candidate_eligible": 409,
+        "date": "2026-10-19",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.7622549019607843137254901961",
+            "factor": "liquidity",
+            "original": "0.7598039215686274509803921569",
+            "symbol": "2884"
+          },
+          {
+            "candidate": "0.7990196078431372549019607843",
+            "factor": "liquidity",
+            "original": "0.8014705882352941176470588235",
+            "symbol": "3044"
+          },
+          {
+            "candidate": "0.875",
+            "factor": "liquidity",
+            "original": "0.8725490196078431372549019608",
+            "symbol": "6278"
+          },
+          {
+            "candidate": "0.7450980392156862745098039216",
+            "factor": "liquidity",
+            "original": "0.7426470588235294117647058824",
+            "symbol": "2886"
+          },
+          {
+            "candidate": "0.2598039215686274509803921569",
+            "factor": "liquidity",
+            "original": "0.2573529411764705882352941176",
+            "symbol": "5469"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 5
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 409,
+        "original_query_start": "2026-04-22",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-23",
+        "candidate_eligible": 404,
+        "date": "2026-10-20",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.7791563275434243176178660050",
+            "factor": "liquidity",
+            "original": "0.7816377171215880893300248139",
+            "symbol": "6209"
+          },
+          {
+            "candidate": "0.4516129032258064516129032258",
+            "factor": "liquidity",
+            "original": "0.4491315136476426799007444169",
+            "symbol": "1102"
+          },
+          {
+            "candidate": "0.5285359801488833746898263027",
+            "factor": "liquidity",
+            "original": "0.5260545905707196029776674938",
+            "symbol": "9904"
+          },
+          {
+            "candidate": "0.2506203473945409429280397022",
+            "factor": "liquidity",
+            "original": "0.2481389578163771712158808933",
+            "symbol": "5469"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 4
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 404,
+        "original_query_start": "2026-04-23",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-24",
+        "candidate_eligible": 405,
+        "date": "2026-10-21",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.5",
+            "factor": "liquidity",
+            "original": "0.4975247524752475247524752475",
+            "symbol": "5876"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 1
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 405,
+        "original_query_start": "2026-04-24",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-27",
+        "candidate_eligible": 406,
+        "date": "2026-10-22",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.8271604938271604938271604938",
+            "factor": "liquidity",
+            "original": "0.8246913580246913580246913580",
+            "symbol": "2891"
+          },
+          {
+            "candidate": "0.8148148148148148148148148148",
+            "factor": "liquidity",
+            "original": "0.8123456790123456790123456790",
+            "symbol": "6456"
+          },
+          {
+            "candidate": "0.6172839506172839506172839506",
+            "factor": "liquidity",
+            "original": "0.6148148148148148148148148148",
+            "symbol": "2027"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 3
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 406,
+        "original_query_start": "2026-04-25",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-04-30",
+        "candidate_eligible": 406,
+        "date": "2026-10-27",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.6395061728395061728395061728",
+            "factor": "liquidity",
+            "original": "0.6370370370370370370370370370",
+            "symbol": "2801"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 1
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 406,
+        "original_query_start": "2026-04-30",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-04",
+        "candidate_eligible": 406,
+        "date": "2026-10-28",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.8395061728395061728395061728",
+            "factor": "liquidity",
+            "original": "0.8419753086419753086419753086",
+            "symbol": "2603"
+          },
+          {
+            "candidate": "0.7703703703703703703703703704",
+            "factor": "liquidity",
+            "original": "0.7679012345679012345679012346",
+            "symbol": "2884"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 406,
+        "original_query_start": "2026-05-01",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-04",
+        "candidate_eligible": 406,
+        "date": "2026-10-29",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.6395061728395061728395061728",
+            "factor": "liquidity",
+            "original": "0.6370370370370370370370370370",
+            "symbol": "2801"
+          },
+          {
+            "candidate": "0.7703703703703703703703703704",
+            "factor": "liquidity",
+            "original": "0.7679012345679012345679012346",
+            "symbol": "2884"
+          },
+          {
+            "candidate": "0.5111111111111111111111111111",
+            "factor": "liquidity",
+            "original": "0.5086419753086419753086419753",
+            "symbol": "2254"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 3
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 406,
+        "original_query_start": "2026-05-02",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-04",
+        "candidate_eligible": 408,
+        "date": "2026-10-30",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.6412776412776412776412776413",
+            "factor": "liquidity",
+            "original": "0.6388206388206388206388206388",
+            "symbol": "2801"
+          },
+          {
+            "candidate": "0.7739557739557739557739557740",
+            "factor": "liquidity",
+            "original": "0.7714987714987714987714987715",
+            "symbol": "2884"
+          },
+          {
+            "candidate": "0.3955773955773955773955773956",
+            "factor": "liquidity",
+            "original": "0.3931203931203931203931203931",
+            "symbol": "6214"
+          },
+          {
+            "candidate": "0.5159705159705159705159705160",
+            "factor": "liquidity",
+            "original": "0.5135135135135135135135135135",
+            "symbol": "2254"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 4
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 408,
+        "original_query_start": "2026-05-03",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-06",
+        "candidate_eligible": 406,
+        "date": "2026-11-02",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.4074074074074074074074074074",
+            "factor": "liquidity",
+            "original": "0.4049382716049382716049382716",
+            "symbol": "6214"
+          },
+          {
+            "candidate": "0.5876543209876543209876543210",
+            "factor": "liquidity",
+            "original": "0.5851851851851851851851851852",
+            "symbol": "5880"
+          },
+          {
+            "candidate": "0.4419753086419753086419753086",
+            "factor": "liquidity",
+            "original": "0.4395061728395061728395061728",
+            "symbol": "1102"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 3
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 406,
+        "original_query_start": "2026-05-06",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-07",
+        "candidate_eligible": 408,
+        "date": "2026-11-03",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.5945945945945945945945945946",
+            "factor": "liquidity",
+            "original": "0.5921375921375921375921375921",
+            "symbol": "5880"
+          },
+          {
+            "candidate": "0.5847665847665847665847665848",
+            "factor": "liquidity",
+            "original": "0.5823095823095823095823095823",
+            "symbol": "9904"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 408,
+        "original_query_start": "2026-05-07",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-08",
+        "candidate_eligible": 410,
+        "date": "2026-11-04",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [
+          {
+            "candidate": "0.6992665036674816625916870416",
+            "factor": "liquidity",
+            "original": "0.6968215158924205378973105134",
+            "symbol": "4904"
+          },
+          {
+            "candidate": "0.7383863080684596577017114914",
+            "factor": "liquidity",
+            "original": "0.7359413202933985330073349633",
+            "symbol": "2609"
+          }
+        ],
+        "factor_differences": {
+          "liquidity": 2
+        },
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 410,
+        "original_query_start": "2026-05-08",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-11",
+        "candidate_eligible": 409,
+        "date": "2026-11-05",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 409,
+        "original_query_start": "2026-05-09",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-11",
+        "candidate_eligible": 412,
+        "date": "2026-11-06",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 412,
+        "original_query_start": "2026-05-10",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-13",
+        "candidate_eligible": 416,
+        "date": "2026-11-09",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 416,
+        "original_query_start": "2026-05-13",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-14",
+        "candidate_eligible": 414,
+        "date": "2026-11-10",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 414,
+        "original_query_start": "2026-05-14",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-15",
+        "candidate_eligible": 412,
+        "date": "2026-11-11",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 412,
+        "original_query_start": "2026-05-15",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-18",
+        "candidate_eligible": 411,
+        "date": "2026-11-12",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 411,
+        "original_query_start": "2026-05-16",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-18",
+        "candidate_eligible": 412,
+        "date": "2026-11-13",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 412,
+        "original_query_start": "2026-05-17",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-20",
+        "candidate_eligible": 412,
+        "date": "2026-11-16",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 412,
+        "original_query_start": "2026-05-20",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-21",
+        "candidate_eligible": 412,
+        "date": "2026-11-17",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {},
+        "missing_original_top_symbols": [],
+        "original_eligible": 412,
+        "original_query_start": "2026-05-21",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-22",
+        "candidate_eligible": 414,
+        "date": "2026-11-18",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 20
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 414,
+        "original_query_start": "2026-05-22",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-25",
+        "candidate_eligible": 420,
+        "date": "2026-11-19",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 21
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 420,
+        "original_query_start": "2026-05-23",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-25",
+        "candidate_eligible": 424,
+        "date": "2026-11-20",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 22
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 424,
+        "original_query_start": "2026-05-24",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-27",
+        "candidate_eligible": 424,
+        "date": "2026-11-23",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 23,
+          "7710": 20
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 424,
+        "original_query_start": "2026-05-27",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-28",
+        "candidate_eligible": 422,
+        "date": "2026-11-24",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 24,
+          "7710": 21
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 422,
+        "original_query_start": "2026-05-28",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-05-29",
+        "candidate_eligible": 417,
+        "date": "2026-11-25",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 25,
+          "7710": 22
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 417,
+        "original_query_start": "2026-05-29",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-01",
+        "candidate_eligible": 416,
+        "date": "2026-11-26",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 26
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 416,
+        "original_query_start": "2026-05-30",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-01",
+        "candidate_eligible": 411,
+        "date": "2026-11-27",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 27
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 411,
+        "original_query_start": "2026-05-31",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-03",
+        "candidate_eligible": 413,
+        "date": "2026-11-30",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 28
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 413,
+        "original_query_start": "2026-06-03",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-04",
+        "candidate_eligible": 410,
+        "date": "2026-12-01",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 29
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 410,
+        "original_query_start": "2026-06-04",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-05",
+        "candidate_eligible": 403,
+        "date": "2026-12-02",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 30
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 403,
+        "original_query_start": "2026-06-05",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-08",
+        "candidate_eligible": 397,
+        "date": "2026-12-03",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 31
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 397,
+        "original_query_start": "2026-06-06",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-08",
+        "candidate_eligible": 393,
+        "date": "2026-12-04",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 32
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 393,
+        "original_query_start": "2026-06-07",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-10",
+        "candidate_eligible": 388,
+        "date": "2026-12-07",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 33
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 388,
+        "original_query_start": "2026-06-10",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-11",
+        "candidate_eligible": 381,
+        "date": "2026-12-08",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 34
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 381,
+        "original_query_start": "2026-06-11",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-12",
+        "candidate_eligible": 379,
+        "date": "2026-12-09",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 35
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 379,
+        "original_query_start": "2026-06-12",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-15",
+        "candidate_eligible": 376,
+        "date": "2026-12-10",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 36
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 376,
+        "original_query_start": "2026-06-13",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-15",
+        "candidate_eligible": 372,
+        "date": "2026-12-11",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 37
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 372,
+        "original_query_start": "2026-06-14",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-17",
+        "candidate_eligible": 362,
+        "date": "2026-12-14",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 38
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 362,
+        "original_query_start": "2026-06-17",
+        "pre_reviewed_calendar_gap": false
+      },
+      {
+        "available_first_session": "2026-06-18",
+        "candidate_eligible": 357,
+        "date": "2026-12-15",
+        "exclusion_reason_delta": {
+          "INSUFFICIENT_HISTORY": 0,
+          "INSUFFICIENT_LIQUIDITY": 0,
+          "INVALID_PRICE": 0
+        },
+        "factor_difference_details": [],
+        "factor_differences": {},
+        "history_only_exclusions": {
+          "6467": 39
+        },
+        "missing_original_top_symbols": [],
+        "original_eligible": 357,
+        "original_query_start": "2026-06-18",
+        "pre_reviewed_calendar_gap": false
+      }
+    ],
+    "dates_with_top_factor_mismatches": 18,
+    "full_1218_market_certified": false,
+    "historical_input_provenance_certified": false,
+    "legacy_scores_not_recorded": 18,
+    "new_official_fills": 0,
+    "original_files_unchanged": 171,
+    "original_top_factor_values_compared": 5880,
+    "original_top_factor_values_exact": 5839,
+    "production_recovery_authorized": false,
+    "qualification_days_added": 0,
+    "sealed_days": 49,
+    "status": "SIGNAL_PROVENANCE_BLOCKED",
+    "target_differences": [
+      {
+        "date": "2026-10-12",
+        "differing_symbols": [
+          "6257",
+          "6834"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-12",
+        "differing_symbols": [
+          "6257",
+          "6834"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "3044",
+          "6278"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "2886",
+          "3044",
+          "5469",
+          "6278"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "6278"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "3044",
+          "6278"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "3044",
+          "5469",
+          "6278",
+          "6505"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "2886",
+          "6214",
+          "9904"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "differing_symbols": [
+          "2884",
+          "2886",
+          "6214",
+          "9904"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "differing_symbols": [
+          "2801"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "differing_symbols": [
+          "2801"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "differing_symbols": [
+          "2468",
+          "2801",
+          "4960"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "differing_symbols": [
+          "2801"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "differing_symbols": [
+          "2801"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "differing_symbols": [
+          "2801"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "1102",
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "1102",
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "1102",
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "1102",
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "1102",
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "differing_symbols": [
+          "1102",
+          "5880",
+          "6214"
+        ],
+        "strategy": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+      }
+    ],
+    "target_events": 126,
+    "target_score_events_different": 29,
+    "target_score_events_exact": 79,
+    "top_factor_mismatch_counts": {
+      "liquidity": 41
+    },
+    "verified_cache_files": 121
+  },
+  "status": "CANDIDATE_HISTORY_REPLAY_ONLY"
+}

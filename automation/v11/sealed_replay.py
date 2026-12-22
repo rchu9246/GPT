@@ -138,8 +138,12 @@ def point_in_time(days, session):
 
 
 def replay(root,html,cache):
+    return replay_loaded(root,*load_prefix_days(root,html,cache))
+
+
+def replay_loaded(root,days,sealed):
+    """Replay only the sealed dates using separately validated candidate inputs."""
     original=snapshot(root)
-    days,sealed=load_prefix_days(root,html,cache)
     start,stop=sealed[0],sealed[-1]
     reference=load_calendar()
     with tempfile.TemporaryDirectory(prefix="v11-sealed-replay-") as d:

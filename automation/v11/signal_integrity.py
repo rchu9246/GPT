@@ -35,9 +35,14 @@ def verify_cache_receipt(cache, receipt):
 
 
 def audit_signals(root,html,cache):
+    receipt=read_json(RECEIPT)
+    verify_cache_receipt(cache,receipt)
+    return audit_loaded(root,*load_prefix_days(root,html,cache),len(receipt["records"]))
+
+
+def audit_loaded(root,days,sealed,verified_cache_files):
+    """Audit separately validated in-memory candidate input, not production."""
     before=snapshot(root)
-    verify_cache_receipt(cache,read_json(RECEIPT))
-    days,sealed=load_prefix_days(root,html,cache)
     events={}; legacy_missing=[]
     for spec in SHADOW_STRATEGY_REGISTRY:
         ledger=AppendOnlyLedger.load(root/"accounts"/(account_id(spec)+".jsonl"))
@@ -97,7 +102,7 @@ def audit_signals(root,html,cache):
                       "factor_difference_details":rank_examples})
     require(before==snapshot(root),"original archive changed")
     return {"status":"SIGNAL_PROVENANCE_BLOCKED","sealed_days":len(sealed),
-            "original_files_unchanged":len(before),"verified_cache_files":len(read_json(RECEIPT)["records"]),
+            "original_files_unchanged":len(before),"verified_cache_files":verified_cache_files,
             "target_events":len(events),"legacy_scores_not_recorded":len(legacy_missing),"target_score_events_different":len(target_diff),
             "target_score_events_exact":len(events)-len(legacy_missing)-len(target_diff),"target_differences":target_diff,
             "original_top_factor_values_compared":checked,"original_top_factor_values_exact":matched,
