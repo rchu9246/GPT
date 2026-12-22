@@ -1,0 +1,368 @@
+{
+  "cache_raw_source_verified": false,
+  "comparison": {
+    "candidate_equity": "15707426.51153375",
+    "candidate_reconciled_fills": 2000,
+    "counts": {
+      "account_days": 882,
+      "exact_cash": 882,
+      "exact_eligible_counts": 49,
+      "exact_equity": 882,
+      "exact_fees": 882,
+      "exact_fill_lists": 882,
+      "exact_ledger_chains": 0,
+      "exact_ledger_chains_after_legacy_projection": 3,
+      "exact_non_target_events": 4195,
+      "exact_numeric_target_weights": 126,
+      "exact_positions": 882,
+      "exact_target_events": 79,
+      "exact_target_weights": 126,
+      "legacy_schema_only_target_events": 18,
+      "non_target_events_compared": 4195,
+      "target_events_compared": 126
+    },
+    "dates": 49,
+    "eligible_mismatches": [],
+    "mismatches": [],
+    "target_payload_mismatches": [
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+      },
+      {
+        "date": "2026-10-05",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-12",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-12",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-19",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-10-27",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H1_EQUAL_FACTOR_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H2_TREND_MOMENTUM_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP10_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP20_WEEKLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_MONTHLY_V1"
+      },
+      {
+        "date": "2026-11-02",
+        "fields": [
+          "signal_scores"
+        ],
+        "strategy_id": "V10_SHADOW_H3_RISK_ADJUSTED_TOP5_WEEKLY_V1"
+      }
+    ]
+  },
+  "corporate_actions_certified": false,
+  "new_official_fills": 0,
+  "original_files_unchanged": 171,
+  "original_sealed_days": 49,
+  "production_recovery_authorized": false,
+  "qualification_days_added": 0,
+  "source_market_days_through_last_seal": 170,
+  "source_warmup_days": 121,
+  "status": "SEALED_PREFIX_REPLAY_CANDIDATE_ONLY"
+}

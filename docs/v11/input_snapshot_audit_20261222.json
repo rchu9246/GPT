@@ -1,0 +1,556 @@
+{
+  "counts": {
+    "direct_factor_differences": 41,
+    "unresolved_target_events": 29
+  },
+  "historical_as_used_snapshots_recovered": 0,
+  "metric": "MEDIAN_CLOSE_TIMES_VOLUME_20_V1",
+  "new_official_fills": 0,
+  "original_files_unchanged": 171,
+  "pre_signal_capture_certified": false,
+  "production_recovery_authorized": false,
+  "qualification_days_added": 0,
+  "scope_dates": [
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04"
+  ],
+  "sessions": [
+    {
+      "date": "2026-10-05",
+      "direct_factor_differences": 0,
+      "eligible": 386,
+      "excluded": 701,
+      "missing_expected_sessions": [
+        "2026-04-08",
+        "2026-04-09"
+      ],
+      "sha256": "fc08d3b2a322f30ce8460d6d330b106ef810d5312a226c42bc48bd581fa891a9",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-10-06",
+      "direct_factor_differences": 0,
+      "eligible": 389,
+      "excluded": 698,
+      "missing_expected_sessions": [
+        "2026-04-09"
+      ],
+      "sha256": "69789f6cde315b7939b68fcc5e3fa602b7d204d1ceae06a9a174c5dbdea2f271",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-07",
+      "direct_factor_differences": 1,
+      "eligible": 392,
+      "excluded": 689,
+      "missing_expected_sessions": [],
+      "sha256": "6d38052f0831b180a237f01f892db88e10392fc3cdc46d0c42ed0704e8dc2812",
+      "source_sessions": 124,
+      "verified": true
+    },
+    {
+      "date": "2026-10-08",
+      "direct_factor_differences": 2,
+      "eligible": 391,
+      "excluded": 692,
+      "missing_expected_sessions": [],
+      "sha256": "ad3442bd6da06c11d355b90c86a4b149cd58f5f4d56e1ca2aebc1eee5433dc1a",
+      "source_sessions": 124,
+      "verified": true
+    },
+    {
+      "date": "2026-10-12",
+      "direct_factor_differences": 2,
+      "eligible": 394,
+      "excluded": 690,
+      "missing_expected_sessions": [],
+      "sha256": "17e49cf2988aef945030285791258f2f7188405f9a1602df2839608e24ddae4f",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-13",
+      "direct_factor_differences": 1,
+      "eligible": 399,
+      "excluded": 686,
+      "missing_expected_sessions": [],
+      "sha256": "e4bf10578848e554a8aa8f6bebcb0b7473b9d4d9d29fc3d32e70ddd5bc680b4c",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-14",
+      "direct_factor_differences": 1,
+      "eligible": 400,
+      "excluded": 684,
+      "missing_expected_sessions": [],
+      "sha256": "22620856f282711bd47b7cfe30981cc2cdc8b1f20c1125fa28e05a626cc694b4",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-15",
+      "direct_factor_differences": 2,
+      "eligible": 405,
+      "excluded": 678,
+      "missing_expected_sessions": [],
+      "sha256": "cd9be4b4e4757c445075363a000fe1152d04fd08263257aa87670ef0f7ee5244",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-16",
+      "direct_factor_differences": 2,
+      "eligible": 406,
+      "excluded": 675,
+      "missing_expected_sessions": [],
+      "sha256": "fd5537dd65185706cda3a61b94b9ab7e9a3a3c3b751ca5a7c8bb5bc93ce9c558",
+      "source_sessions": 124,
+      "verified": true
+    },
+    {
+      "date": "2026-10-19",
+      "direct_factor_differences": 5,
+      "eligible": 409,
+      "excluded": 673,
+      "missing_expected_sessions": [],
+      "sha256": "2935a65f909053d1b6cc9bf599252137bd97d02e32be885f1c269035603924a5",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-20",
+      "direct_factor_differences": 4,
+      "eligible": 404,
+      "excluded": 681,
+      "missing_expected_sessions": [],
+      "sha256": "dd2ae86be8582e996cb84dd85ef3c385fe9fcd2e96224fbad8bd293f7ad76175",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-21",
+      "direct_factor_differences": 1,
+      "eligible": 405,
+      "excluded": 682,
+      "missing_expected_sessions": [],
+      "sha256": "01fcf574b226b3ae6a9a9f4564370d4fc17a6e6b084594ddb890139315e15265",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-22",
+      "direct_factor_differences": 3,
+      "eligible": 406,
+      "excluded": 675,
+      "missing_expected_sessions": [],
+      "sha256": "2bd361eeb3bf11b6ccc5224808a171b9f088b62c71ce074ef0ec6bc96c726e0d",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-10-27",
+      "direct_factor_differences": 1,
+      "eligible": 406,
+      "excluded": 683,
+      "missing_expected_sessions": [],
+      "sha256": "36e40dd10c07ebfd4b3ccc9bf5e9a4376ccac75cede6df9e14bc316f83fcbe68",
+      "source_sessions": 121,
+      "verified": true
+    },
+    {
+      "date": "2026-10-28",
+      "direct_factor_differences": 2,
+      "eligible": 406,
+      "excluded": 682,
+      "missing_expected_sessions": [],
+      "sha256": "c8d17eefb97ea8e224aa9374bbbff9db5783e0c8879f647b351443c02b664229",
+      "source_sessions": 121,
+      "verified": true
+    },
+    {
+      "date": "2026-10-29",
+      "direct_factor_differences": 3,
+      "eligible": 406,
+      "excluded": 678,
+      "missing_expected_sessions": [],
+      "sha256": "b36ed14634d415f7852089ef08db07fb475844a674a77909258204e5d7898575",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-10-30",
+      "direct_factor_differences": 4,
+      "eligible": 408,
+      "excluded": 679,
+      "missing_expected_sessions": [],
+      "sha256": "b0f70b521dc63f6970e78729f447164aaf5e54e7833a33598d3252ab928df0d8",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-11-02",
+      "direct_factor_differences": 3,
+      "eligible": 406,
+      "excluded": 683,
+      "missing_expected_sessions": [],
+      "sha256": "db1dd6fa86f06b0a7837faedb2ecf48267de8ce8066f5e9acf76149107ff4b1f",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-03",
+      "direct_factor_differences": 2,
+      "eligible": 408,
+      "excluded": 678,
+      "missing_expected_sessions": [],
+      "sha256": "0f44fb830750f105f65376cc8fa06679431dd5adb68a9bbccffbf9b795a87b11",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-04",
+      "direct_factor_differences": 2,
+      "eligible": 410,
+      "excluded": 682,
+      "missing_expected_sessions": [],
+      "sha256": "d5cf126519faecda0523033403b871b5e617f09a77621487981b009fb34b8a9e",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-05",
+      "direct_factor_differences": 0,
+      "eligible": 409,
+      "excluded": 680,
+      "missing_expected_sessions": [],
+      "sha256": "1bc950c5a320055f400e90120b4aebec7bbf63d533efff07035ee1cd1f31e774",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-06",
+      "direct_factor_differences": 0,
+      "eligible": 412,
+      "excluded": 677,
+      "missing_expected_sessions": [],
+      "sha256": "0f9b03cefc03c8d741d9c8e2c7c0815e7544c5f6136b365635260a0d8f9a61b1",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-11-09",
+      "direct_factor_differences": 0,
+      "eligible": 416,
+      "excluded": 675,
+      "missing_expected_sessions": [],
+      "sha256": "dd5540c89c4885fb49eb632252472c369ff208db48b6b8a32779b2705f545a41",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-10",
+      "direct_factor_differences": 0,
+      "eligible": 414,
+      "excluded": 675,
+      "missing_expected_sessions": [],
+      "sha256": "7c8e24cf733a220d590e8862b84aa8e0a5a74faa4bffbb3633c72d4a8492a4bd",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-11",
+      "direct_factor_differences": 0,
+      "eligible": 412,
+      "excluded": 676,
+      "missing_expected_sessions": [],
+      "sha256": "e4bed3774166c1b88d1af196a9298cc4587f2b49fc74f734a27af51b32365a54",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-12",
+      "direct_factor_differences": 0,
+      "eligible": 411,
+      "excluded": 677,
+      "missing_expected_sessions": [],
+      "sha256": "79584eceb556f0ecd772ddceeaab599db5e8b713bb13c571dfd9bfbe250dd786",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-13",
+      "direct_factor_differences": 0,
+      "eligible": 412,
+      "excluded": 677,
+      "missing_expected_sessions": [],
+      "sha256": "32b936ca776cfcc310860dc700ab9edf27495dbb16a66eda4dd261f50a8527e3",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-11-16",
+      "direct_factor_differences": 0,
+      "eligible": 412,
+      "excluded": 676,
+      "missing_expected_sessions": [],
+      "sha256": "dbe6ff3af4b36cf7b95c275f9788a3de36bd1392f4dd075ae85bc3f6f12ff741",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-17",
+      "direct_factor_differences": 0,
+      "eligible": 412,
+      "excluded": 677,
+      "missing_expected_sessions": [],
+      "sha256": "7a62836e03aeec34663547c56affc272371cb19d79a2c177092eb906bfd98963",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-18",
+      "direct_factor_differences": 0,
+      "eligible": 414,
+      "excluded": 676,
+      "missing_expected_sessions": [],
+      "sha256": "f00077de24793434c2bd99cdf73e8bb0eea73ddb4d06d84f46c7e5611fcc3579",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-19",
+      "direct_factor_differences": 0,
+      "eligible": 420,
+      "excluded": 670,
+      "missing_expected_sessions": [],
+      "sha256": "df9208b45d8160e30274cb71f7f010a1bdf487ba7a4057cba02352cf9778e8ce",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-20",
+      "direct_factor_differences": 0,
+      "eligible": 424,
+      "excluded": 666,
+      "missing_expected_sessions": [],
+      "sha256": "5a47321fc52faa4e5fefb414fbd11b94433a7d28008f48a36fa7e9eaa17b3638",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-11-23",
+      "direct_factor_differences": 0,
+      "eligible": 424,
+      "excluded": 667,
+      "missing_expected_sessions": [],
+      "sha256": "cca1dd34fdc01159dab1cff7f5dc68b6303783cd3d3fb6ac1c0587bc4cd48d6a",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-24",
+      "direct_factor_differences": 0,
+      "eligible": 422,
+      "excluded": 669,
+      "missing_expected_sessions": [],
+      "sha256": "e3671bca6447f031a2f88e00126fa889461a02a9801150337b3991305a179b33",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-25",
+      "direct_factor_differences": 0,
+      "eligible": 417,
+      "excluded": 673,
+      "missing_expected_sessions": [],
+      "sha256": "5d288ab2e46f0e26c2e77de93097c2d4dd00d8a33e07b315820775d11e504b1e",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-26",
+      "direct_factor_differences": 0,
+      "eligible": 416,
+      "excluded": 675,
+      "missing_expected_sessions": [],
+      "sha256": "e7227c5b76ac2e3b40abf3dd272c3da72bc5129c9a25aedd3637fccd5a488de6",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-11-27",
+      "direct_factor_differences": 0,
+      "eligible": 411,
+      "excluded": 680,
+      "missing_expected_sessions": [],
+      "sha256": "d68023338bd431c3ad25b1016126ee4cfd9b7f07fa0a383f5a588d37c89f7135",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-11-30",
+      "direct_factor_differences": 0,
+      "eligible": 413,
+      "excluded": 674,
+      "missing_expected_sessions": [],
+      "sha256": "57b9ac50a7e26a8c9fe5e5b604bcc77004e9822443f5da3767ebedb2c97cb23d",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-01",
+      "direct_factor_differences": 0,
+      "eligible": 410,
+      "excluded": 678,
+      "missing_expected_sessions": [],
+      "sha256": "5fb59bbd7a3a7efc83ae82aab617425ea913dfae8ddd1655dc218a21a965e5bc",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-02",
+      "direct_factor_differences": 0,
+      "eligible": 403,
+      "excluded": 686,
+      "missing_expected_sessions": [],
+      "sha256": "57d4f5a8362df5b410606a293264ef2c746482da97bb6ebc8abe890323d4f624",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-03",
+      "direct_factor_differences": 0,
+      "eligible": 397,
+      "excluded": 691,
+      "missing_expected_sessions": [],
+      "sha256": "17fbf79513e58de563bf05dc8ab88f219738f658dfaee80bd8b2326d3301ca8c",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-04",
+      "direct_factor_differences": 0,
+      "eligible": 393,
+      "excluded": 691,
+      "missing_expected_sessions": [],
+      "sha256": "18fc00fdbabb5cda62f8958b707b484aac8bae3f3e0d82d67b453c9e804f6b0c",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-12-07",
+      "direct_factor_differences": 0,
+      "eligible": 388,
+      "excluded": 700,
+      "missing_expected_sessions": [],
+      "sha256": "73ca3eb26f2cf0e47443d166a7b1e7fa7b06b702cb65d89c168aa32416d97435",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-08",
+      "direct_factor_differences": 0,
+      "eligible": 381,
+      "excluded": 702,
+      "missing_expected_sessions": [],
+      "sha256": "811d61c5de986e019361f12bb37136d558f5bf264e50af406a2828b88f5f50b7",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-09",
+      "direct_factor_differences": 0,
+      "eligible": 379,
+      "excluded": 707,
+      "missing_expected_sessions": [],
+      "sha256": "a5fea5a6a60d828ec0c745753bc439bb7960475f8b70edaa574313c66cdf286f",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-10",
+      "direct_factor_differences": 0,
+      "eligible": 376,
+      "excluded": 708,
+      "missing_expected_sessions": [],
+      "sha256": "e3fab1e80e2560bf66d639a09fb1d94884b2e0e07d61f7e9cdc1c16cf4a31283",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-11",
+      "direct_factor_differences": 0,
+      "eligible": 372,
+      "excluded": 717,
+      "missing_expected_sessions": [],
+      "sha256": "8417e73b1b795586b7286d030d133402adda3ae723f75c44336af480db0a027a",
+      "source_sessions": 123,
+      "verified": true
+    },
+    {
+      "date": "2026-12-14",
+      "direct_factor_differences": 0,
+      "eligible": 362,
+      "excluded": 723,
+      "missing_expected_sessions": [],
+      "sha256": "0e32429325f762245cbf495278fbeb0d108a96ddd9e3aa12ff902db27693ea7c",
+      "source_sessions": 122,
+      "verified": true
+    },
+    {
+      "date": "2026-12-15",
+      "direct_factor_differences": 0,
+      "eligible": 357,
+      "excluded": 723,
+      "missing_expected_sessions": [],
+      "sha256": "7211611a7a206a21b8c2e8308cd2bec2c632a0def58e0171002436fc21bc10e1",
+      "source_sessions": 122,
+      "verified": true
+    }
+  ],
+  "snapshots_verified": 49,
+  "status": "CANDIDATE_SNAPSHOTS_VERIFIED_HISTORICAL_REPAIR_BLOCKED",
+  "unique_normalized_inputs": 170,
+  "window_source_counts": {
+    "ARCHIVED_NORMALIZED_SESSION": 20,
+    "RECEIPT_VERIFIED_NORMALIZED_CACHE": 17
+  }
+}
